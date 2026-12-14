@@ -1,0 +1,6 @@
+{
+  "name": "Gastos Mensais",
+  "description": "Gerenciador simples e intuitivo de despesas e gastos mensais com resumo financeiro, gráficos por categoria e armazenamento local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
